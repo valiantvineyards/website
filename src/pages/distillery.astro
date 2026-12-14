@@ -17,7 +17,15 @@ import ryeWhiskey5Year from "../assets/images/spirits/rye-whiskey-5-year.webp";
 import rum from "../assets/images/spirits/rum.webp";
 import straightBourbon from "../assets/images/spirits/straight-bourbon-whiskey.webp";
 
-const spirits = [
+type Spirit = {
+  name: string;
+  image: ImageMetadata;
+  category: string;
+  description: string;
+  link?: { href: string; label: string };
+};
+
+const spirits: Spirit[] = [
   {
     name: "South Dakota Club Vodka",
     image: vodka,
@@ -53,7 +61,8 @@ const spirits = [
     name: "Clay Turner 5 Year Straight Bourbon",
     image: straightBourbon,
     category: "Bourbon • Aged 5 Years",
-    description: "A gold medal bourbon praised for its silky barrel influence. Full flavored and bold, yet restrained."
+    description: "A gold medal bourbon praised for its silky barrel influence. Full flavored and bold, yet restrained.",
+    link: { href: "/stories/blind-tasting-challenge-video/", label: "Watch the blind tasting" }
   }
 ];
 ---
@@ -119,6 +128,12 @@ const spirits = [
               <p class="text-muted-foreground text-base leading-relaxed">
                 {spirit.description}
               </p>
+              {spirit.link && (
+                <a href={spirit.link.href} class="mt-auto pt-4 inline-flex items-center gap-1 text-gold font-medium hover:underline">
+                  {spirit.link.label}
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              )}
             </div>
           </article>
         ))}
