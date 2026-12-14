@@ -6,7 +6,7 @@ Astro + Svelte static site for Valiant Vineyards, hosted on Cloudflare Pages. No
 
 - Merging to `main` deploys production immediately. Push feature branches freely (they get preview URLs), but don't open a PR until I say it's ready to go live. Never merge PRs yourself.
 - Never commit directly to `main`.
-- No "Co-Authored-By" lines in commits; no Claude attribution in PR descriptions.
+- No "Co-Authored-By" lines in commits.
 - Local npm is 11, CI uses npm 10, which is stricter about the lockfile. After any change to `package-lock.json`, run `npx -y npm@10 install --package-lock-only` then `npx -y npm@10 ci`, and commit anything that adds.
 
 ## Content
