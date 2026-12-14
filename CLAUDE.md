@@ -83,4 +83,3 @@ Required in Cloudflare Pages dashboard:
 
 - **Never commit directly to `main`** — Always create a feature branch first. GitHub requires a PR for all merges into main; pushing directly is prohibited.
 - Do not include "Co-Authored-By" lines in commit messages.
-- Do not include "Created with Claude Code" or similar attribution lines in pull request descriptions.
